@@ -20,6 +20,7 @@
 
   <!-- A local Ollama, for the end-to-end tests that run only with AKINLY_OLLAMA set. -->
   <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.AI" VersionOverride="10.11.1" />
     <PackageReference Include="OllamaSharp" />
   </ItemGroup>
 
